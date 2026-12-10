@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix Remix KNOWLEDGE QUEST",
+  "description": "Game edukasi petualangan interaktif untuk siswa SMA kelas X, XI, dan XII (IPA, IPS, Umum) — Explore Knowledge, Conquer Challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

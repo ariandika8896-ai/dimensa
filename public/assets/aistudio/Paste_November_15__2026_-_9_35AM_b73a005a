@@ -1,0 +1,764 @@
+# MASTER PROMPT REVISI KNOWLEDGE QUEST
+## Visual Upgrade, Gameplay, NPC Examination, Randomization, Gate System, dan Level Completion
+
+Lakukan pembaruan menyeluruh terhadap proyek KNOWLEDGE QUEST yang SUDAH ADA di Google AI Studio.
+
+**JANGAN membuat proyek baru. Jangan menghapus atau merusak fitur yang masih berfungsi.**
+
+Periksa struktur kode, komponen, sistem gameplay, penyimpanan data, dan navigasi yang sudah ada sebelum melakukan perubahan. Pertahankan arsitektur yang masih layak dan integrasikan pembaruan ke dalam proyek saat ini.
+
+Tujuan utama pembaruan ini adalah menjadikan KNOWLEDGE QUEST sebagai game edukasi 2D side-scrolling platformer dengan kualitas visual profesional, mekanisme permainan yang benar-benar berfungsi, dan identitas visual orisinal yang cocok untuk siswa SMA kelas X, XI, dan XII.
+
+---
+
+# 1. HAPUS SISTEM DAFTAR MISI LAMA
+
+Saat ini masih terdapat halaman/menu Daftar Misi yang menampilkan kartu-kartu seperti:
+- Misi 1: Dinamika Ekspor, Kurs & Neraca.
+- Misi 2: Merancang Kota Inklusif & Berkelanjutan.
+- Misi 3: Simulasi Kebijakan Ekonomi Hijau.
+- Tombol Ulangi Misi, Jalankan Misi, dan Selesaikan Level Sebelumnya.
+
+Halaman tersebut merupakan sistem misi lama dan tidak lagi menjadi alur utama permainan.
+
+Lakukan hal berikut:
+1. Hapus atau nonaktifkan halaman Daftar Misi lama beserta kartu-kartu misinya.
+2. Hapus navigasi yang mengarahkan pemain ke halaman misi lama tersebut.
+3. Jangan tampilkan kembali kuis lama melalui menu Peta Dunia.
+4. Jadikan Peta Dunia sebagai tempat utama untuk memilih level.
+5. Kuis tetap menjadi bagian dari gameplay melalui mystery box dan ujian NPC.
+6. Pastikan tidak ada tombol atau menu lama yang masih mengarahkan pemain ke alur permainan yang sudah dihapus.
+
+Jangan menghapus data progres, profil, XP, gold, koin, badge, atau riwayat aktivitas pemain yang sudah tersimpan.
+
+---
+
+# 2. WORLD MAP DAN PROGRES LEVEL
+
+Pertahankan sistem Peta Dunia yang memiliki 10 level.
+
+Ketentuannya:
+- Level 1 sampai Level 10 ditampilkan pada peta dunia.
+- Level 1 menjadi level pertama yang bisa dimainkan.
+- Level berikutnya terkunci sampai level sebelumnya berhasil diselesaikan.
+- Setiap level nantinya dapat memiliki tema lingkungan, tantangan, dan materi edukasi yang berbeda.
+- Untuk pembaruan saat ini, fokuskan implementasi gameplay penuh pada Level 1.
+- Level 2–10 tetap memiliki struktur progres dan status terkunci/terbuka, tetapi jangan membuatnya seolah-olah sudah memiliki gameplay lengkap apabila belum diimplementasikan.
+
+Setelah Level 1 selesai, Level 2 terbuka. Simpan progres tersebut secara permanen pada profil pemain.
+
+---
+
+# 3. ROMBAK TOTAL KUALITAS VISUAL GAMEPLAY
+
+Ini merupakan salah satu prioritas tertinggi.
+
+Tampilan gameplay saat ini masih terlihat sederhana, burik, dan seperti game prototipe. Karakter, pohon, penjaga, tanah, pipa, dan objek lainnya masih memiliki bentuk yang terlalu sederhana.
+
+Saya ingin kualitas visual yang jauh lebih tinggi.
+
+## Arah visual
+
+Gunakan gaya **premium high-resolution 2D platformer game art**, dengan identitas visual orisinal untuk KNOWLEDGE QUEST.
+
+Target visual:
+- Detail tinggi dan tajam.
+- Ilustrasi 2D yang konsisten.
+- Proporsi karakter yang bagus.
+- Lingkungan kaya detail.
+- Pencahayaan dan bayangan natural.
+- Animasi halus.
+- Warna menarik tetapi tidak terlalu kekanak-kanakan.
+- Cocok untuk siswa SMA.
+
+Jangan sekadar memperbesar sprite lama, menambahkan glow, atau mengganti warna objek lama. Ganti aset placeholder yang buruk dengan aset visual baru yang jauh lebih berkualitas.
+
+## Karakter utama
+
+Desain ulang karakter pemain:
+- Bentuk tubuh manusia yang proporsional.
+- Wajah, rambut, mata, pakaian, sepatu, dan aksesori terlihat detail.
+- Siluet mudah dikenali.
+- Warna dan desain pakaian konsisten.
+- Tidak terlihat seperti karakter kotak atau gambar sederhana.
+
+Buat animasi yang berbeda dan halus untuk:
+- Idle.
+- Berjalan.
+- Berlari.
+- Melompat.
+- Jatuh.
+- Mendarat.
+- Berinteraksi.
+- Menang atau menyelesaikan level.
+
+Gerakan harus terlihat alami dan responsif.
+
+## Lingkungan
+
+Desain ulang:
+- Pohon dengan dedaunan dan batang yang lebih detail.
+- Rumput dengan variasi bentuk dan tekstur.
+- Bunga, semak, batu, dan tanaman kecil.
+- Tanah dengan tekstur dan lapisan yang jelas.
+- Platform dengan material dan detail yang meyakinkan.
+- Pipa dan objek lingkungan dengan bentuk lebih bagus dalam gaya ilustrasi game.
+- Pegunungan dan bukit berlapis.
+- Elemen latar depan dan latar belakang yang memiliki kedalaman.
+
+Gunakan parallax scrolling agar lingkungan terasa hidup saat kamera mengikuti karakter.
+
+## Langit dan awan
+
+Awan bergerak yang sudah ada merupakan salah satu bagian visual yang disukai.
+
+**Pertahankan animasi awan yang bergerak. Jangan menggantinya dengan gambar statis.**
+
+Tingkatkan kualitasnya dengan:
+- Bentuk awan lebih halus dan detail.
+- Gradasi warna dan pencahayaan.
+- Bayangan lembut.
+- Beberapa lapisan awan dengan kecepatan berbeda.
+- Gerakan alami dan tidak kaku.
+- Langit biru yang cerah dengan pencahayaan matahari yang bagus.
+
+Pastikan animasi awan tetap berjalan lancar tanpa mengganggu performa permainan.
+
+---
+
+# 4. MEKANISME JURANG, JATUH, NYAWA, DAN RESPAWN
+
+Saat ini terdapat area jurang di antara platform, tetapi karakter masih bisa berdiri atau melewati area tersebut seolah-olah ada lantai.
+
+Perbaiki sistem collision dan fisika agar jurang benar-benar menjadi bahaya.
+
+Ketentuan:
+1. Area jurang tidak memiliki permukaan tabrakan yang bisa diinjak.
+2. Karakter harus benar-benar jatuh saat melewati tepi platform.
+3. Gunakan gravitasi dan sistem collision yang benar.
+4. Tampilkan animasi jatuh yang sesuai.
+5. Saat karakter jatuh melewati batas kematian, kurangi nyawa sebanyak satu.
+6. Karakter kembali ke titik awal level setelah kehilangan nyawa.
+7. Tampilkan animasi respawn yang halus.
+8. Koin dan progres yang sudah berhasil dikumpulkan tetap tersimpan sesuai aturan permainan.
+9. Pastikan karakter tidak bisa berjalan di udara, berdiri di atas jurang, atau menembus platform secara tidak sengaja.
+
+**Tidak boleh ada bendera checkpoint di sepanjang level.** Gunakan titik awal level sebagai lokasi respawn.
+
+Jika nyawa habis, tampilkan layar Game Over dengan pilihan untuk mengulang level sesuai mekanisme yang berlaku.
+
+Pastikan pengurangan nyawa dan respawn hanya diproses satu kali untuk setiap kejadian jatuh.
+
+---
+
+# 5. HAPUS SEMUA BENDERA CHECKPOINT
+
+Saat ini terdapat beberapa bendera kecil di sepanjang perjalanan yang digunakan sebagai checkpoint.
+
+**Hapus seluruh bendera checkpoint tersebut.**
+
+Jangan menggantinya dengan bendera checkpoint model lain.
+
+Sistem permainan tidak lagi menggunakan bendera checkpoint di tengah level.
+
+Satu-satunya bendera yang boleh ada adalah bendera penyelesaian level di garis akhir.
+
+---
+
+# 6. ROMBAK DESAIN PENJAGA NPC
+
+NPC penjaga yang sekarang terlihat seperti karakter kotak sederhana harus diganti sepenuhnya.
+
+Gunakan konsep desain penjaga yang dipilih dari **referensi sebelah kiri pada pilihan desain sebelumnya**.
+
+Arah desain:
+- Penjaga manusia bergaya ilustrasi game 2D premium.
+- Proporsi tubuh alami dan tidak berbentuk kotak.
+- Wajah, mata, rambut, pakaian, sepatu, dan aksesori detail.
+- Memiliki seragam atau pakaian khas penjaga petualangan.
+- Gunakan kombinasi warna biru tua dan aksen emas yang elegan.
+- Memiliki karakter dan identitas visual yang mudah dikenali.
+- Cocok dengan dunia KNOWLEDGE QUEST.
+
+Buat sprite dan animasi:
+- Idle atau berdiri.
+- Bernapas atau bergerak ringan.
+- Menyapa pemain.
+- Berbicara.
+- Memberikan reaksi setelah pemain menjawab pertanyaan.
+
+NPC harus memiliki kualitas visual yang seimbang dengan karakter utama dan lingkungan.
+
+Jangan hanya mempercantik NPC lama. Buat ulang aset karakter NPC.
+
+## Interaksi NPC
+
+Ketika pemain mendekati NPC:
+1. Tampilkan indikator bahwa NPC bisa diajak berinteraksi.
+2. Pemain menekan tombol E pada laptop atau tombol interaksi pada perangkat mobile.
+3. NPC memulai dialog.
+4. Tampilkan tombol NEXT untuk melanjutkan dialog.
+5. Setelah dialog selesai, mulai ujian akhir yang terdiri dari tiga pertanyaan.
+6. Pertanyaan muncul satu per satu.
+7. Tampilkan hasil dan feedback setelah pemain menjawab.
+
+---
+
+# 7. ROMBAK TOTAL DESAIN GERBANG TERKUNCI
+
+Gerbang saat ini hanya berupa tiang sederhana berwarna merah muda dengan tulisan TERKUNCI. Desain tersebut harus dihapus dan diganti.
+
+Gunakan konsep gerbang yang dipilih dari **referensi sebelah kiri pada pilihan desain sebelumnya**.
+
+Arah desain:
+- Gerbang besar bergaya petualangan fantasi 2D.
+- Dua pilar batu kokoh di sisi kiri dan kanan.
+- Pintu besi atau mekanisme energi di bagian tengah.
+- Ornamen logam emas.
+- Ukiran dan detail arsitektur.
+- Simbol kunci atau rune bercahaya biru saat masih terkunci.
+- Bayangan dan pencahayaan yang menyatu dengan lingkungan.
+- Desain terlihat megah, berkualitas tinggi, dan cocok sebagai gerbang akhir level.
+
+Gerbang harus menjadi objek lingkungan yang nyata, bukan sekadar tulisan atau ikon.
+
+## Mekanisme gerbang
+
+Ketika pemain belum memenuhi syarat ujian NPC:
+- Gerbang tetap tertutup.
+- Efek visual menunjukkan bahwa gerbang terkunci.
+- Karakter tidak boleh bisa melewati gerbang.
+- Collision gerbang harus benar-benar aktif.
+- Berikan feedback bahwa ujian belum berhasil diselesaikan.
+
+Jika pemain memenuhi syarat kelulusan ujian NPC:
+- Gerbang mulai bereaksi.
+- Simbol kunci atau rune menyala.
+- Mekanisme gerbang bergerak.
+- Pintu terbuka dengan animasi yang halus.
+- Mainkan efek suara pembukaan gerbang jika audio tersedia.
+- Nonaktifkan collision penghalang setelah gerbang benar-benar terbuka.
+- Pemain baru bisa melewati gerbang setelah animasi pembukaan selesai.
+
+Jika pemain gagal ujian:
+- Gerbang tetap terkunci.
+- Pemain mendapatkan feedback.
+- Pemain harus mengulang ujian NPC.
+- Jangan pernah membuka gerbang jika syarat kelulusan belum terpenuhi.
+
+Pastikan gerbang memiliki ukuran dan posisi yang sesuai dengan karakter serta kamera gameplay.
+
+---
+
+# 8. SISTEM MYSTERY BOX DAN BANK SOAL
+
+Pertahankan sistem mystery box dengan tanda tanya.
+
+Setiap level memiliki bank soal tetap yang sesuai dengan:
+- Kelas X, XI, atau XII.
+- Kategori IPA, IPS, atau Umum.
+- Tema dan materi level tersebut.
+
+Untuk Level 1, gunakan satu bank soal tetap yang berisi minimal enam pertanyaan berkualitas.
+
+## Aturan pengacakan awal yang wajib dipatuhi
+
+Jangan membuat dua kumpulan pertanyaan acak yang terpisah.
+
+Gunakan satu kumpulan soal yang sama untuk mystery box dan ujian NPC.
+
+Contoh: Level 1 memiliki enam soal tetap, yaitu Q1 sampai Q6.
+
+Saat pemain memulai satu percobaan level:
+1. Acak seluruh enam soal dalam satu proses shuffle.
+2. Ambil tiga soal pertama hasil shuffle untuk tiga mystery box.
+3. Tempatkan masing-masing satu soal pada setiap mystery box.
+4. Gunakan tiga soal sisanya untuk ujian NPC.
+5. Urutan ketiga soal NPC mengikuti urutan hasil shuffle yang tersisa.
+
+Contoh pemain A:
+- Mystery Box 1: Q3.
+- Mystery Box 2: Q2.
+- Mystery Box 3: Q5.
+- NPC: Q1, Q4, Q6.
+
+Contoh pemain B:
+- Mystery Box 1: Q2.
+- Mystery Box 2: Q6.
+- Mystery Box 3: Q1.
+- NPC: Q5, Q3, Q4.
+
+Dengan demikian:
+- Bank soal tetap sama.
+- Pertanyaan tidak berubah isi atau materinya.
+- Hanya alokasi dan urutan pertanyaan yang berbeda.
+- Tidak boleh ada pertanyaan yang muncul dua kali dalam satu percobaan level.
+- Setiap mystery box hanya memiliki satu pertanyaan.
+- Ujian NPC selalu memiliki tiga pertanyaan.
+
+Gunakan ID akun atau ID profil unik yang persisten sebagai dasar penyimpanan assignment. Jangan hanya menggunakan nickname.
+
+Simpan hasil shuffle dan pembagian soal agar tidak berubah ketika pemain melakukan refresh atau melanjutkan permainan yang belum selesai.
+
+Jangan melakukan shuffle ulang setiap kali pemain membuka halaman atau memuat ulang game.
+
+Saat pemain memulai ulang level setelah menyelesaikan percobaan sebelumnya, buat shuffle baru sesuai aturan.
+
+Jika bank soal belum mencukupi, jangan mengklaim bahwa seluruh pemain mendapatkan pembagian yang unik. Pastikan jumlah soal cukup untuk kebutuhan sistem.
+
+---
+
+# 9. MEKANISME MYSTERY BOX
+
+Setiap mystery box harus menjadi objek fisik di dalam gameplay.
+
+Ketika pemain melompat dan mengenai bagian bawah mystery box:
+1. Deteksi tabrakan dari arah bawah.
+2. Mystery box bergerak atau memantul sedikit.
+3. Tampilkan animasi dan efek visual.
+4. Pertanyaan dari bank soal muncul.
+5. Pemain menjawab pertanyaan.
+6. Berikan feedback benar atau salah.
+7. Berikan XP sesuai aturan reward.
+8. Tandai mystery box sebagai sudah digunakan.
+9. Mystery box yang sudah digunakan tidak boleh memberikan pertanyaan atau reward kedua kalinya dalam percobaan yang sama.
+
+Jangan menampilkan kuis secara otomatis ketika pemain hanya melewati kotak. Pemain harus benar-benar memukul bagian bawah kotak dengan lompatan.
+
+---
+
+# 10. ATURAN UJIAN NPC: MINIMAL DUA JAWABAN BENAR
+
+Ini merupakan mekanisme penting yang wajib diimplementasikan secara tepat.
+
+Ujian NPC terdiri dari tepat tiga pertanyaan yang sudah dialokasikan dari hasil shuffle awal bank soal Level 1.
+
+**Syarat kelulusan: pemain harus menjawab minimal dua dari tiga pertanyaan dengan benar.**
+
+Ketentuan hasil:
+- 3 benar, 0 salah: LULUS.
+- 2 benar, 1 salah: LULUS.
+- 1 benar, 2 salah: GAGAL.
+- 0 benar, 3 salah: GAGAL.
+
+Jika pemain menjawab minimal dua pertanyaan dengan benar:
+1. Tampilkan hasil ujian.
+2. Tampilkan jumlah jawaban benar dan salah.
+3. Berikan feedback kelulusan.
+4. Tandai ujian NPC sebagai lulus.
+5. Aktifkan mekanisme pembukaan gerbang.
+6. Setelah gerbang terbuka, pemain dapat melanjutkan ke bendera akhir.
+
+Jika pemain hanya menjawab satu atau tidak ada jawaban benar:
+1. Tampilkan hasil ujian sebagai GAGAL.
+2. Berikan informasi jumlah jawaban benar dan salah.
+3. Jangan membuka gerbang.
+4. Jangan mengizinkan karakter melewati gerbang.
+5. Tampilkan tombol untuk mengulang ujian NPC.
+
+Pemain wajib mengulang ujian NPC sampai mendapatkan minimal dua jawaban benar.
+
+**Jangan mengulang seluruh level ketika pemain gagal ujian NPC.** Pemain hanya perlu mengulang tiga soal ujian NPC tersebut.
+
+---
+
+# 11. PENGACAKAN ULANG KHUSUS SAAT UJIAN NPC GAGAL
+
+Fitur ini wajib ditambahkan.
+
+Ketika pemain gagal ujian NPC karena hanya mendapatkan nol atau satu jawaban benar, lakukan pengacakan ulang khusus untuk ujian NPC.
+
+**PENTING: Pengacakan ulang hanya berlaku pada tiga pertanyaan yang sudah dialokasikan untuk NPC. Jangan mengacak ulang seluruh bank soal dan jangan mengubah assignment mystery box.**
+
+Ada dua jenis pengacakan:
+
+## A. Acak ulang urutan tiga pertanyaan NPC
+
+Gunakan tiga pertanyaan NPC yang sama dari percobaan awal.
+
+Jangan mengambil pertanyaan baru dari bank soal.
+
+Jangan mengambil soal yang sebelumnya sudah ditempatkan di mystery box.
+
+Acak kembali urutan ketiga pertanyaan NPC.
+
+Contoh:
+
+Percobaan NPC pertama:
+1. Q1
+2. Q4
+3. Q6
+
+Jika pemain gagal, percobaan ulang dapat menjadi:
+1. Q6
+2. Q1
+3. Q4
+
+Percobaan ulang berikutnya dapat memiliki urutan lain, misalnya:
+1. Q4
+2. Q6
+3. Q1
+
+Urutan harus diacak ulang setiap kali pemain gagal dan memulai percobaan ulang.
+
+## B. Acak ulang posisi pilihan jawaban
+
+Selain urutan soal, posisi pilihan jawaban pada setiap pertanyaan juga harus diacak ulang.
+
+Contoh:
+
+Sebelum pengacakan:
+
+- A. Jawaban benar
+- B. Jawaban salah
+- C. Jawaban salah
+- D. Jawaban salah
+
+Setelah pengacakan:
+
+- A. Jawaban salah
+- B. Jawaban salah
+- C. Jawaban benar
+- D. Jawaban salah
+
+Pada percobaan berikutnya, posisi jawaban benar dapat berubah lagi.
+
+Ketentuan:
+1. Acak posisi semua pilihan jawaban pada setiap pertanyaan NPC.
+2. Jangan mengubah isi teks pilihan jawaban.
+3. Jangan mengubah jawaban yang secara materi benar.
+4. Jangan mengubah isi pertanyaan.
+5. Pastikan pilihan jawaban tidak terduplikasi atau hilang.
+6. Posisi jawaban benar harus benar-benar mengikuti hasil pengacakan.
+7. Gunakan ID atau nilai unik setiap pilihan jawaban untuk memeriksa kebenaran, bukan mengandalkan huruf A/B/C/D atau posisi indeks.
+8. Pastikan sistem penilaian tetap akurat setelah pengacakan.
+
+## C. Hal yang tidak boleh berubah ketika ujian NPC diulang
+
+Ketika pemain gagal dan mengulang ujian NPC:
+- Tiga pertanyaan yang digunakan tetap sama.
+- Isi dan materi pertanyaan tetap sama.
+- Pilihan jawaban tetap sama secara isi.
+- Hanya urutan pertanyaan yang berubah.
+- Hanya posisi pilihan jawaban yang berubah.
+- Mystery box tidak berubah.
+- Pertanyaan yang sudah ditempatkan di mystery box tidak boleh masuk ke ujian NPC.
+- Reward dari mystery box tidak boleh diberikan ulang.
+- Tidak boleh ada pengacakan ulang terhadap seluruh bank soal.
+
+## D. Reset penilaian untuk setiap percobaan ulang
+
+Setiap kali pemain memulai ulang ujian NPC:
+- Reset penghitung jawaban benar dan salah untuk percobaan baru.
+- Reset status soal yang sudah dijawab pada percobaan ujian sebelumnya.
+- Tampilkan kembali tiga soal satu per satu dengan urutan baru.
+- Simpan hasil percobaan sebelumnya dalam riwayat jika sistem riwayat tersedia.
+- Jangan menggabungkan nilai percobaan sebelumnya dengan nilai percobaan baru.
+- Penilaian kelulusan hanya berdasarkan tiga jawaban pada percobaan ujian yang sedang berlangsung.
+
+Pemain tetap harus mendapatkan minimal dua jawaban benar dalam satu percobaan ujian untuk membuka gerbang.
+
+## E. Simpan status pengacakan dengan benar
+
+Simpan urutan pertanyaan dan posisi pilihan jawaban untuk setiap percobaan ujian NPC.
+
+Jika pemain melakukan refresh saat sedang mengerjakan ujian:
+- Pertanyaan dan posisi jawaban yang sedang aktif tidak boleh berubah.
+- Pemain melanjutkan ujian yang sama.
+- Jangan melakukan shuffle ulang hanya karena halaman dimuat ulang.
+
+Pengacakan ulang baru terjadi setelah pemain dinyatakan gagal dan secara eksplisit memilih untuk mengulang ujian.
+
+---
+
+# 12. ALUR LEVEL 1
+
+Pastikan Level 1 memiliki urutan gameplay yang jelas:
+
+1. Pemain memulai dari titik awal level.
+2. Pemain menjelajahi dunia dan melewati platform.
+3. Pemain mengumpulkan koin.
+4. Pemain melompati jurang dan menghindari bahaya.
+5. Pemain menemukan tiga mystery box.
+6. Pemain memukul setiap mystery box dari bawah dan menjawab pertanyaannya.
+7. Pemain melanjutkan perjalanan menuju NPC penjaga.
+8. Pemain berbicara dengan NPC.
+9. Pemain menjawab tiga pertanyaan ujian akhir.
+10. Jika pemain menjawab minimal dua pertanyaan dengan benar, ujian dinyatakan lulus.
+11. Jika pemain hanya menjawab satu atau tidak ada jawaban benar, ujian dinyatakan gagal dan harus diulang.
+12. Saat mengulang, hanya urutan tiga soal NPC dan posisi pilihan jawabannya yang diacak ulang.
+13. Setelah ujian lulus, gerbang terbuka.
+14. Pemain melewati gerbang.
+15. Pemain melanjutkan perjalanan menuju bendera akhir.
+16. Pemain melewati garis akhir.
+17. Bendera akhir naik.
+18. Layar LEVEL COMPLETED muncul.
+19. Sistem menghitung reward dan menyimpan progres.
+20. Level berikutnya terbuka.
+
+Jangan menghilangkan elemen gameplay yang sudah berfungsi dan masih sesuai dengan alur tersebut.
+
+---
+
+# 13. BENDERA PENYELESAIAN LEVEL
+
+Bendera akhir merupakan satu-satunya bendera yang boleh muncul di dalam level.
+
+Gunakan desain bendera yang detail dan konsisten dengan gaya visual premium game.
+
+Ketentuan:
+- Bendera berada di area garis akhir setelah gerbang.
+- Pada awalnya bendera dalam posisi turun atau belum terangkat.
+- Pemain harus benar-benar mencapai dan melewati garis akhir.
+- Setelah karakter melewati garis akhir, aktifkan animasi bendera naik ke atas tiang.
+- Bendera bergerak secara halus.
+- Setelah animasi selesai, tampilkan tulisan LEVEL COMPLETED!
+- Jangan menampilkan status selesai hanya karena pemain mendekati bendera.
+- Penyelesaian level hanya boleh terjadi satu kali untuk setiap percobaan.
+
+Pastikan pemicu penyelesaian level menggunakan collision atau trigger area yang benar.
+
+---
+
+# 14. LAYAR HASIL LEVEL COMPLETED
+
+Buat layar hasil yang terlihat profesional seperti game petualangan modern.
+
+Gunakan tampilan yang menarik dengan animasi masuk, panel hasil yang rapi, ikon reward, dan hierarki informasi yang jelas.
+
+Judul utama:
+
+LEVEL COMPLETED!
+
+Tampilkan informasi berikut:
+
+## A. Reward
+- Gold yang diperoleh.
+- XP yang diperoleh.
+- Bonus penyelesaian level.
+- Bonus khusus jika ada.
+
+## B. Rincian pencapaian
+- Jumlah koin yang dikumpulkan.
+- Jumlah mystery box yang diselesaikan.
+- Jumlah pertanyaan mystery box yang dijawab benar.
+- Jumlah pertanyaan NPC yang dijawab benar pada percobaan yang berhasil.
+- Total pertanyaan yang dijawab benar.
+- Jumlah percobaan ujian NPC jika tersedia.
+- Jumlah nyawa yang tersisa.
+- Waktu penyelesaian level jika sistem waktu tersedia.
+
+## C. Badge dan penghargaan
+
+Berikan badge apabila pemain memenuhi syarat tertentu.
+
+Contoh:
+- Perfect Knowledge: semua pertanyaan dijawab benar pada percobaan yang berhasil.
+- Treasure Hunter: berhasil mengumpulkan semua koin.
+- Survivor: menyelesaikan level tanpa kehilangan nyawa.
+- Level Conqueror: berhasil menyelesaikan level.
+
+Jangan memberikan badge jika syaratnya belum terpenuhi.
+
+## D. Tombol
+
+Sediakan:
+- Lanjut ke Peta Dunia.
+- Mainkan Ulang Level.
+- Lanjutkan ke Level Berikutnya jika sudah terbuka.
+
+Tombol harus benar-benar berfungsi.
+
+## E. Perhitungan reward
+
+Gunakan aturan reward yang konsisten:
+- Gold dari koin dan bonus yang ditentukan.
+- XP dari pertanyaan mystery box yang berhasil diselesaikan.
+- XP dari ujian NPC yang berhasil diselesaikan.
+- Bonus XP penyelesaian level.
+- Bonus lain hanya jika memang ada ketentuannya.
+
+Jangan menghitung reward dua kali ketika layar hasil dibuka kembali, pemain melakukan refresh, atau kembali ke halaman sebelumnya.
+
+Simpan hasil reward dan status penyelesaian secara persisten.
+
+Kegagalan ujian NPC dan pengulangan ujian tidak boleh menyebabkan reward mystery box diberikan ulang.
+
+---
+
+# 15. SISTEM KONTROL DAN FISIKA
+
+Pertahankan kontrol yang sudah ada dan pastikan semuanya responsif.
+
+Laptop:
+- A atau panah kiri: bergerak ke kiri.
+- D atau panah kanan: bergerak ke kanan.
+- Space: melompat.
+- Shift: berlari.
+- E: interaksi dengan NPC.
+- P: pause.
+
+Mobile:
+- Tombol arah kiri dan kanan.
+- Tombol lompat.
+- Tombol interaksi.
+- Tombol pause.
+
+Pastikan:
+- Karakter tidak bisa melompat terus-menerus tanpa menyentuh tanah.
+- Karakter tidak menembus platform.
+- Karakter tidak bisa melewati gerbang terkunci.
+- Karakter bisa jatuh ke jurang.
+- Kecepatan lari dan lompatan terasa natural.
+- Kamera mengikuti karakter dengan halus.
+- Semua kontrol berfungsi pada laptop dan mobile.
+
+---
+
+# 16. AUDIO DAN EFEK
+
+Jika sistem audio tersedia, pertahankan dan tingkatkan:
+- Musik latar petualangan.
+- Suara mengambil koin.
+- Suara mystery box ketika dipukul.
+- Suara jawaban benar dan salah.
+- Suara dialog NPC.
+- Suara gerbang terbuka.
+- Suara bendera naik.
+- Efek penyelesaian level.
+
+Berikan opsi untuk mengatur atau mematikan musik dan efek suara.
+
+Jangan menggunakan musik, karakter, logo, atau aset berhak cipta dari game lain. Gunakan identitas orisinal KNOWLEDGE QUEST.
+
+---
+
+# 17. DATA DAN PENYIMPANAN
+
+Pertahankan data yang sudah ada:
+- Nickname.
+- Avatar.
+- Kelas.
+- Kategori.
+- XP.
+- Gold.
+- Koin.
+- Badge.
+- Riwayat aktivitas.
+- Progres level.
+- Status level terkunci/terbuka.
+- Status penyelesaian level.
+
+Tambahkan penyimpanan yang diperlukan untuk:
+- Nyawa.
+- Status mystery box yang sudah digunakan.
+- Hasil shuffle soal awal.
+- Assignment pertanyaan untuk mystery box dan NPC.
+- Urutan pertanyaan NPC.
+- Posisi pilihan jawaban NPC.
+- Jawaban pemain.
+- Status dan hasil setiap percobaan ujian NPC.
+- Status kelulusan ujian NPC.
+- Status gerbang.
+- Status bendera akhir.
+- Reward yang sudah diberikan.
+
+Pastikan:
+1. Data tidak hilang saat refresh atau pemain keluar lalu kembali.
+2. Shuffle awal tidak berubah saat permainan dilanjutkan.
+3. Pengacakan ulang ujian NPC hanya terjadi ketika pemain gagal dan memilih mengulang.
+4. Mystery box tidak terpengaruh oleh pengulangan ujian NPC.
+5. Reward tidak diberikan ganda.
+6. Progres level tersimpan secara persisten.
+7. Status gerbang dan penyelesaian level konsisten dengan hasil ujian.
+
+---
+
+# 18. KUALITAS IMPLEMENTASI DAN PENGUJIAN
+
+Jangan hanya mengubah tampilan statis atau membuat mockup.
+
+Semua mekanisme harus benar-benar berfungsi.
+
+Gunakan teknologi game 2D yang sesuai dengan arsitektur proyek saat ini. Jika proyek sudah menggunakan Phaser atau HTML5 Canvas, pertahankan dan tingkatkan implementasinya. Jangan mengganti teknologi tanpa alasan teknis yang kuat.
+
+Lakukan pengujian berikut:
+
+## Pengujian gameplay
+- Karakter dapat bergerak, berlari, dan melompat.
+- Jurang benar-benar menyebabkan karakter jatuh.
+- Nyawa berkurang dengan benar.
+- Respawn kembali ke titik awal level.
+- Semua bendera checkpoint sudah dihapus.
+- Koin dapat dikumpulkan.
+
+## Pengujian mystery box
+- Setiap kotak hanya memiliki satu pertanyaan.
+- Pertanyaan muncul ketika kotak dipukul dari bawah.
+- Kotak tidak memberikan pertanyaan dan reward dua kali.
+- Assignment soal tetap setelah refresh.
+
+## Pengujian NPC
+- NPC dapat diajak berinteraksi.
+- NPC memberikan tepat tiga pertanyaan.
+- Dua atau tiga jawaban benar menghasilkan kelulusan.
+- Nol atau satu jawaban benar menghasilkan kegagalan.
+- Ketika gagal, gerbang tetap terkunci.
+- Tombol ulang ujian berfungsi.
+- Pengulangan hanya mengacak tiga pertanyaan NPC.
+- Posisi pilihan jawaban juga diacak.
+- Isi pertanyaan dan pilihan jawaban tidak berubah.
+- Sistem tetap menilai jawaban benar secara akurat meskipun posisi pilihan berubah.
+- Nilai percobaan sebelumnya tidak tercampur dengan percobaan baru.
+- Refresh tidak memicu shuffle ulang tanpa alasan.
+
+## Pengujian gerbang dan penyelesaian
+- Gerbang terkunci benar-benar menghalangi karakter.
+- Gerbang terbuka hanya setelah pemain lulus ujian.
+- Animasi pembukaan selesai sebelum collision gerbang dinonaktifkan.
+- Bendera akhir naik setelah pemain melewati garis akhir.
+- Layar LEVEL COMPLETED hanya muncul setelah pemicu akhir aktif.
+- Reward hanya diberikan satu kali.
+
+## Pengujian progres
+- Data profil tetap aman.
+- XP, gold, koin, dan badge tersimpan.
+- Level 2 terbuka setelah Level 1 selesai.
+- Sistem Daftar Misi lama sudah tidak muncul.
+- Gameplay berjalan dengan baik pada laptop dan mobile.
+
+Optimalkan performa agar animasi tetap halus.
+
+Jangan mengorbankan kualitas visual demi efek yang berlebihan. Prioritaskan aset yang tajam, animasi konsisten, gameplay responsif, dan pengalaman bermain yang stabil.
+
+---
+
+# 19. PRIORITAS PENGERJAAN
+
+Kerjakan berdasarkan urutan prioritas berikut:
+
+1. Rombak total kualitas visual karakter utama, lingkungan, NPC, dan gerbang.
+2. Perbaiki fisika dan collision jurang agar karakter benar-benar jatuh.
+3. Hapus semua bendera checkpoint.
+4. Implementasikan sistem nyawa dan respawn ke titik awal level.
+5. Perbaiki interaksi NPC dan ujian tiga pertanyaan.
+6. Terapkan syarat kelulusan minimal dua jawaban benar.
+7. Implementasikan pengacakan ulang khusus tiga soal NPC dan posisi pilihan jawabannya ketika pemain gagal.
+8. Implementasikan gerbang fisik yang hanya terbuka setelah pemain lulus ujian.
+9. Implementasikan bendera akhir yang naik setelah pemain melewati garis akhir.
+10. Buat layar LEVEL COMPLETED beserta perhitungan reward.
+11. Hapus sistem Daftar Misi lama dan rapikan navigasi.
+12. Pastikan seluruh data profil dan progres tetap aman.
+13. Uji keseluruhan gameplay dari awal sampai akhir, termasuk skenario gagal dan mengulang ujian NPC.
+
+---
+
+# HASIL AKHIR YANG DIHARAPKAN
+
+KNOWLEDGE QUEST harus terasa seperti game edukasi 2D platformer modern yang benar-benar siap dimainkan oleh siswa SMA, bukan sekadar prototipe dengan karakter dan objek sederhana.
+
+Pemain harus dapat menikmati perjalanan, mengumpulkan koin, menyelesaikan mystery box, menghadapi ujian NPC, mengulang ujian jika gagal dengan urutan soal dan pilihan jawaban yang berubah, membuka gerbang setelah lulus, lalu menyelesaikan level melalui bendera akhir.
+
+Jaga identitas KNOWLEDGE QUEST, pertahankan fitur yang sudah berfungsi, dan lakukan pembaruan secara menyeluruh tanpa merusak data maupun sistem yang sudah ada.
+
+**Jangan hanya menyatakan bahwa fitur sudah dibuat. Pastikan setiap fitur benar-benar terimplementasi, terhubung dengan sistem gameplay, dan telah diuji.**

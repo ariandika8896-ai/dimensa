@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="dmFavHexGrad" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="dmFavBgGrad" x1="10" y1="6" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0FAFF" />
+      <stop offset="55%" stop-color="#EEF5FF" />
+      <stop offset="100%" stop-color="#F3EEFF" />
+    </linearGradient>
+    <linearGradient id="dmFavPrismFront" x1="16" y1="16" x2="38" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A5F3FC" stop-opacity="0.94" />
+      <stop offset="45%" stop-color="#22D3EE" stop-opacity="0.86" />
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.88" />
+    </linearGradient>
+    <linearGradient id="dmFavPrismSide" x1="28" y1="14" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.86" />
+      <stop offset="48%" stop-color="#2563EB" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="dmFavPrismBack" x1="17" y1="16" x2="47" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.38" />
+    </linearGradient>
+    <linearGradient id="dmFavPrismGloss" x1="20" y1="16" x2="36" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.82" />
+      <stop offset="60%" stop-color="#E0F7FF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="dmFavShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E3A8A" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#1E3A8A" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Hexagon Frame -->
+  <path
+    d="M32 3.5L56.68 17.75V46.25L32 60.5L7.32 46.25V17.75L32 3.5Z"
+    fill="url(#dmFavBgGrad)"
+    stroke="url(#dmFavHexGrad)"
+    stroke-width="4.2"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M32 7.5L53.2 19.75V44.25L32 56.5L10.8 44.25V19.75L32 7.5Z"
+    stroke="#FFFFFF"
+    stroke-opacity="0.7"
+    stroke-width="1.1"
+    stroke-linejoin="round"
+  />
+
+  <!-- Soft Floating Shadow -->
+  <ellipse cx="32.5" cy="50.5" rx="14" ry="2.6" fill="url(#dmFavShadow)" />
+
+  <!-- Back Internal Glass Planes -->
+  <polygon points="27.5,16.5 38.0,14.0 27.0,40.5 16.5,43.0" fill="url(#dmFavPrismBack)" />
+  <polygon points="16.5,43.0 27.0,40.5 48.0,44.0 37.5,46.5" fill="#4F46E5" fill-opacity="0.26" />
+  <path
+    d="M38 14L27 40.5M27 40.5L16.5 43M27 40.5L48 44"
+    stroke="#C4B5FD"
+    stroke-opacity="0.5"
+    stroke-width="0.95"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Right Extruded 3D Facet -->
+  <polygon points="27.5,16.5 38.0,14.0 48.0,44.0 37.5,46.5" fill="url(#dmFavPrismSide)" />
+  <polygon points="27.5,16.5 38.0,14.0 42.5,27.5 32.8,31.5" fill="#FFFFFF" fill-opacity="0.22" />
+
+  <!-- Front Translucent Glass Face -->
+  <polygon points="27.5,16.5 16.5,43.0 37.5,46.5" fill="url(#dmFavPrismFront)" />
+  <polygon points="27.5,16.5 20.6,33.2 31.8,30.2 34.4,37.4 27.5,16.5" fill="url(#dmFavPrismGloss)" />
+  <polygon points="27.5,16.5 21.8,30.4 30.8,26.8" fill="#FFFFFF" fill-opacity="0.45" />
+
+  <!-- Specular Edge Highlights -->
+  <polygon
+    points="27.5,16.5 38.0,14.0 48.0,44.0 37.5,46.5"
+    stroke="#DDD6FE"
+    stroke-opacity="0.78"
+    stroke-width="1.15"
+    stroke-linejoin="round"
+  />
+  <polygon
+    points="27.5,16.5 16.5,43.0 37.5,46.5"
+    stroke="#E0F7FF"
+    stroke-opacity="0.92"
+    stroke-width="1.35"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M27.5 16.5L37.5 46.5M27.5 16.5L38 14"
+    stroke="#FFFFFF"
+    stroke-opacity="0.92"
+    stroke-width="1.5"
+    stroke-linecap="round"
+  />
+  <circle cx="27.5" cy="16.6" r="1.35" fill="#FFFFFF" fill-opacity="0.95" />
+</svg>
